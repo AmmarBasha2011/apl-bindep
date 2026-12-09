@@ -1,20 +1,20 @@
 {
-  "name": "bindep",
-  "package": "bindep",
-  "version": "1.0.0",
-  "title": "مكتبة bindep — مكتبة bindep للغة APL للغة APL",
-  "description": "مكتبة bindep للغة APL. كلمات عربية للغة APL تلف حزمة bindep.",
-  "entry": "bindep_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "bindep"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "bindep"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-bindep"
+ "name": "bindep",
+ "package": "bindep",
+ "version": "1.0.0",
+ "title": "مكتبة bindep للغة APL",
+ "description": "مكتبة bindep للغة APL. كلمات عربية للغة APL تلف حزمة bindep.",
+ "entry": "bindep_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "bindep"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "bindep"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-bindep"
 }
