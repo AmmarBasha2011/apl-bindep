@@ -3,7 +3,7 @@
  "package": "bindep",
  "version": "1.0.0",
  "title": "مكتبة bindep للغة APL",
- "description": "مكتبة bindep للغة APL. كلمات عربية للغة APL تلف حزمة bindep.",
+ "description": "إدارة التبعيات الثنائية بأسماء عربية: قراءة إصدارات الحزم في Apk وPacman.",
  "entry": "bindep_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
